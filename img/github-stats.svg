@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Muja Kayadan&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 32, Total Commits  (last year) : 1371, Total PRs: 622, Total Issues: 130, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 32, Total Commits  (last year) : 1373, Total PRs: 622, Total Issues: 130, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 79.70374849420384;
+        stroke-dashoffset: 79.69857299796203;
       }
     }
   
