@@ -1,34 +1,27 @@
-<p align="center">
-  <img src="img/welcome.png" alt="Hello! It is Muja." />
-</p>
+# Muja Kayadan
 
-<h1 align="center">Muja Kayadan</h1>
+**Senior AI Engineer · AI agents, language models and computer vision**
 
-<p align="center">
-  <em>Senior AI Engineer · LLM Systems · Computer Vision · Travel as a feature, not a bug</em>
-</p>
+I build tools for engineers working with AI agents. I also publish the experiments behind them, including the cases where a model picks the wrong tool or a second agent fails to catch a mistake.
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&pause=1000&color=FE428E&center=true&vCenter=true&width=560&lines=Senior+AI+Engineer;Production+LLM+%26+RAG+systems;Computer+Vision+%26+3D+perception;Leading+full-stack+product+teams;Lived+in+7+countries,+30%2B+visited" alt="Typing headline" />
-  </a>
-</p>
+[Portfolio](https://mujakayadan.com/) · [Research papers](https://mujakayadan.com/papers/) · [YouTube demos](https://www.youtube.com/@MujaKayadan) · [LinkedIn](https://www.linkedin.com/in/muja-kayadan/)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Senior_AI_Engineer_@_Athene-FE428E?style=for-the-badge" alt="Senior AI Engineer at Athene" />
-  <img src="https://img.shields.io/badge/West_Des_Moines,_IA-1A1B27?style=for-the-badge&logo=googlemaps&logoColor=white" alt="West Des Moines, IA" />
-  <a href="https://github.com/mujakayadan">
-    <img src="https://img.shields.io/github/followers/mujakayadan?style=for-the-badge&logo=github&logoColor=white&color=181717" alt="GitHub followers" />
-  </a>
-  <a href="https://komarev.com/ghpvc/?username=mujakayadan">
-    <img src="https://komarev.com/ghpvc/?username=mujakayadan&label=PROFILE+VIEWS&color=2ccce4&style=for-the-badge&base=1808" alt="Profile views" />
-  </a>
-  <a href="https://www.mujakayadan.com">
-    <img src="https://img.shields.io/badge/Website-mujakayadan.com-FE428E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-</p>
+## Start with a question
 
----
+| What are you trying to do? | Start here |
+| --- | --- |
+| Give a coding agent access to infrastructure with explicit permissions | [Tickit](https://github.com/mujakayadan/tickit) |
+| Use the same tools and skills across coding assistants | [LiteMCP](https://github.com/mujakayadan/litemcp) |
+| Test whether an agent knows when to skip a tool call | [Skill-LoRA-Bench](https://github.com/mujakayadan/skill-lora-bench) · [Read the experiment](https://mujakayadan.com/papers/skill-lora-bench/) |
+| Compare independent AI reviews with a group decision | [Plenum](https://github.com/mujakayadan/plenum) · [Read the study](https://mujakayadan.com/papers/plenum-evidence-exchange/) |
+| Turn one portfolio into a tailored résumé and website | [Yarba](https://yarba.app/) · [Watch the walkthrough](https://www.youtube.com/watch?v=8PDiqARL_Rw) |
+| Review wildlife sightings from camera footage | [Fairfield Wildlife](https://github.com/mujakayadan/fairfield-wildlife) · [Explore the pipeline](https://mujakayadan.com/papers/fairfield-wildlife/) |
+
+## From the lab
+
+[Watch three agents build and test software](https://www.youtube.com/watch?v=Kz5ctvXqKRU) · [Inspect the Dark Factory results](https://github.com/mujakayadan/dark-factory)
+
+The second build passed 10 of 12 new checks. It also failed three checks the first build had passed. The repository includes the test results, agent roles and handoff protocol.
 
 ## About
 
@@ -103,7 +96,7 @@ Things I keep coming back to when nobody asked me to:
   ![Duolingo Streak](https://img.shields.io/badge/My_Current_Duolingo_Streak-2015-brightgreen?style=for-the-badge&logo=duolingo&logoColor=white)
 - **Chickens, seriously.** Co-author of [*High accuracy gender determination using the egg shape index*](https://www.nature.com/articles/s41598-023-27772-4) in *Nature Scientific Reports* — sexing chicks from egg shape so fewer male chicks get culled.
 - **Chess vs models.** I benchmark how well LLMs actually play, not how well they talk about playing, in [LLM-Chess-Eval](https://github.com/mujakayadan/LLM-Chess-Eval).
-- **Career tooling.** I like automating the unfun parts of job search. [YARBA](https://www.yarba.app) is the current app ([backend](https://github.com/mujakayadan/yarba-backend), [frontend](https://github.com/mujakayadan/yarba-frontend)). [EnvMasker](https://github.com/mujakayadan/EnvMasker) hides secrets before they leak.
+- **Career tooling.** I like automating the unfun parts of job search. [YARBA](https://yarba.app) is the current app ([backend](https://github.com/mujakayadan/yarba-backend), [frontend](https://github.com/mujakayadan/yarba-frontend)). [EnvMasker](https://github.com/mujakayadan/EnvMasker) hides secrets before they leak.
 
 ### Travel & living map
 
@@ -113,12 +106,12 @@ Countries in coral are places I have lived. Blue is everywhere I have been.
   <img src="./img/map.png" alt="Countries I have lived in and visited" width="720" />
 </p>
 
-## Featured work
+## More projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://www.yarba.app">YARBA</a></h3>
+      <h3><a href="https://yarba.app">YARBA</a></h3>
       Portfolio-first AI for truthful resumes, cover letters, and job applications. Successor to Resume-Builder-TeX.
       <p>
         <a href="https://github.com/mujakayadan/yarba-backend"><img src="https://img.shields.io/badge/Backend-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Backend" /></a>
@@ -162,7 +155,7 @@ Countries in coral are places I have lived. Blue is everywhere I have been.
   <a href="https://www.linkedin.com/in/muja-kayadan/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.mujakayadan.com">
+  <a href="https://mujakayadan.com">
     <img src="https://img.shields.io/badge/Website-FE428E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
   <a href="https://github.com/mujakayadan">
